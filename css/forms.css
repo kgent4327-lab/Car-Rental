@@ -1,0 +1,12 @@
+/* ===== Formularet ===== */
+.form-wrap { display: flex; justify-content: center; padding: 40px 20px; }
+.form { background: #fff; width: 100%; max-width: 440px; padding: 30px; border-radius: var(--radius); box-shadow: 0 2px 12px rgba(0,0,0,.1); display: flex; flex-direction: column; gap: 10px; }
+.form label { font-weight: 600; }
+.form input[type=text], .form input[type=email], .form input[type=password], .form select { width: 100%; padding: 10px; border: 1px solid #cbd5e1; border-radius: var(--radius); font-size: 1rem; }
+.pw-field { display: flex; gap: 8px; }
+.toggle-pw { background: var(--dark); color: #fff; border: none; padding: 0 14px; border-radius: var(--radius); cursor: pointer; }
+.check { display: flex; align-items: center; gap: 8px; font-weight: normal !important; }
+fieldset { border: 1px solid #cbd5e1; border-radius: var(--radius); padding: 10px; display: flex; gap: 20px; }
+.msg { font-weight: bold; text-align: center; }
+.msg.ok { color: #059669; } .msg.err { color: #dc2626; }
+.alt { text-align: center; }
