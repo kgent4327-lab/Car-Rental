@@ -14,3 +14,16 @@
   .slide h1 { font-size: 1.5rem; }
   fieldset { flex-direction: column; gap: 8px; }
 }
+
+
+/* ===== Hero me foto ===== */
+@media (max-width: 900px) {
+  .slide { padding: 20px 60px; gap: 24px; }
+  .slide-img { height: 220px; }
+}
+@media (max-width: 600px) {
+  .slide { flex-direction: column; padding: 20px 50px; gap: 12px; text-align: center; }
+  .slide-text { align-items: center; gap: 10px; }
+  .slide-img { height: 110px; max-width: 80%; }
+  .slider { height: 400px; }
+}

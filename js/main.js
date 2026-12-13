@@ -72,3 +72,16 @@ if (calcCar) {
   calcDays.addEventListener("input", update);
   update();
 }
+
+
+/* ===== Numeruesi i statistikave ===== */
+document.querySelectorAll(".count").forEach(el => {
+  const target = Number(el.dataset.target);
+  const step = Math.max(1, Math.ceil(target / 60));
+  let value = 0;
+  const timer = setInterval(() => {
+    value = Math.min(target, value + step);
+    el.textContent = value;
+    if (value === target) clearInterval(timer);
+  }, 25);
+});
