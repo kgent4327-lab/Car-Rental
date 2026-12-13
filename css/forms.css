@@ -10,3 +10,12 @@ fieldset { border: 1px solid #cbd5e1; border-radius: var(--radius); padding: 10p
 .msg { font-weight: bold; text-align: center; }
 .msg.ok { color: #059669; } .msg.err { color: #dc2626; }
 .alt { text-align: center; }
+
+
+
+/* ===== Lightbox ===== */
+.lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.85); z-index: 100; flex-direction: column; justify-content: center; align-items: center; gap: 12px; cursor: pointer; }
+.lightbox.open { display: flex; }
+.lightbox img { max-width: 90%; max-height: 80vh; border-radius: var(--radius); }
+.lightbox p { color: #fff; font-size: 1.2rem; }
+.lb-close { position: absolute; top: 20px; right: 30px; color: #fff; font-size: 2.5rem; }
