@@ -14,16 +14,39 @@
     <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
     <nav><ul id="navList"><li><a href="index.html">Ballina</a></li><li><a href="cars.html" class="active">Makinat</a></li><li><a href="about.html">Rreth Nesh</a></li><li><a href="login.html">Login</a></li><li><a href="register.html">Register</a></li></ul></nav>
   </header>
-  <main>
+      <main>
     <section class="section">
       <h2>Flota jone</h2>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">Te gjitha</button>
+        <button class="filter" data-filter="ekonomike">Ekonomike</button>
+        <button class="filter" data-filter="premium">Premium</button>
+        <button class="filter" data-filter="familjare">Familjare</button>
+      </div>
       <div class="cards">
-        <article class="card car"><div class="car-img"><img src="images/golf.jpg" alt="Volkswagen Golf" loading="lazy"></div><h3>Volkswagen Golf</h3><p>Manual · Dizel · 5 vende</p><p class="price">30€ <small>/ dite</small></p><a class="btn small" href="login.html">Rezervo</a></article>
-        <article class="card car"><div class="car-img"><img src="images/audi-a4.jpg" alt="Audi A4" loading="lazy"></div><h3>Audi A4</h3><p>Automatik · Benzine · 5 vende</p><p class="price">55€ <small>/ dite</small></p><a class="btn small" href="login.html">Rezervo</a></article>
-        <article class="card car"><div class="car-img"><img src="images/yaris.jpg" alt="Toyota Yaris" loading="lazy"></div><h3>Toyota Yaris</h3><p>Manual · Hibrid · 5 vende</p><p class="price">25€ <small>/ dite</small></p><a class="btn small" href="login.html">Rezervo</a></article>
-        <article class="card car"><div class="car-img"><img src="images/v-class.jpg" alt="Mercedes V-Class" loading="lazy"></div><h3>Mercedes V-Class</h3><p>Automatik · Dizel · 7 vende</p><p class="price">90€ <small>/ dite</small></p><a class="btn small" href="login.html">Rezervo</a></article>
-        <article class="card car"><div class="car-img"><img src="images/bmw-320i.jpg" alt="BMW 320i" loading="lazy"></div><h3>BMW 320i</h3><p>Automatik · Benzine · 5 vende</p><p class="price">65€ <small>/ dite</small></p><a class="btn small" href="login.html">Rezervo</a></article>
-        <article class="card car"><div class="car-img"><img src="images/octavia.jpg" alt="Skoda Octavia" loading="lazy"></div><h3>Skoda Octavia</h3><p>Manual · Dizel · 5 vende</p><p class="price">35€ <small>/ dite</small></p><a class="btn small" href="login.html">Rezervo</a></article>
+        <article class="card car" data-category="ekonomike" data-price="30"><div class="car-img"><img src="images/golf.jpg" alt="Volkswagen Golf" loading="lazy"></div><h3>Volkswagen Golf</h3><p>Manual · Dizel · 5 vende</p><p class="price">30€ <small>/ dite</small></p><a class="btn small" href="login.html">Rezervo</a></article>
+        <article class="card car" data-category="premium" data-price="55"><div class="car-img"><img src="images/audi-a4.jpg" alt="Audi A4" loading="lazy"></div><h3>Audi A4</h3><p>Automatik · Benzine · 5 vende</p><p class="price">55€ <small>/ dite</small></p><a class="btn small" href="login.html">Rezervo</a></article>
+        <article class="card car" data-category="ekonomike" data-price="25"><div class="car-img"><img src="images/yaris.jpg" alt="Toyota Yaris" loading="lazy"></div><h3>Toyota Yaris</h3><p>Manual · Hibrid · 5 vende</p><p class="price">25€ <small>/ dite</small></p><a class="btn small" href="login.html">Rezervo</a></article>
+        <article class="card car" data-category="familjare" data-price="90"><div class="car-img"><img src="images/v-class.jpg" alt="Mercedes V-Class" loading="lazy"></div><h3>Mercedes V-Class</h3><p>Automatik · Dizel · 7 vende</p><p class="price">90€ <small>/ dite</small></p><a class="btn small" href="login.html">Rezervo</a></article>
+        <article class="card car" data-category="premium" data-price="65"><div class="car-img"><img src="images/bmw-320i.jpg" alt="BMW 320i" loading="lazy"></div><h3>BMW 320i</h3><p>Automatik · Benzine · 5 vende</p><p class="price">65€ <small>/ dite</small></p><a class="btn small" href="login.html">Rezervo</a></article>
+        <article class="card car" data-category="familjare" data-price="35"><div class="car-img"><img src="images/octavia.jpg" alt="Skoda Octavia" loading="lazy"></div><h3>Skoda Octavia</h3><p>Manual · Dizel · 5 vende</p><p class="price">35€ <small>/ dite</small></p><a class="btn small" href="login.html">Rezervo</a></article>
+      </div>
+    </section>
+    <section class="section">
+      <h2>Kalkulatori i cmimit</h2>
+      <div class="calc-box">
+        <label for="calcCar">Makina</label>
+        <select id="calcCar">
+          <option value="30">Volkswagen Golf - 30€ / dite</option>
+          <option value="55">Audi A4 - 55€ / dite</option>
+          <option value="25">Toyota Yaris - 25€ / dite</option>
+          <option value="90">Mercedes V-Class - 90€ / dite</option>
+          <option value="65">BMW 320i - 65€ / dite</option>
+          <option value="35">Skoda Octavia - 35€ / dite</option>
+        </select>
+        <label for="calcDays">Numri i diteve</label>
+        <input type="number" id="calcDays" min="1" max="30" value="3">
+        <p class="calc-total">Totali: <span id="calcTotal">90</span>€</p>
       </div>
     </section>
     <aside class="section note"><h3>Informata</h3><p>Mosha minimale 21 vjeç. Duhet leje drejtimi e vlefshme dhe depozite 100€.</p></aside>
@@ -34,3 +57,5 @@
   <script src="js/main.js"></script>
 </body>
 </html>
+
+  <script src="js/cars.js"></script>

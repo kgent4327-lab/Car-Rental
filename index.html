@@ -14,7 +14,33 @@
     <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
     <nav><ul id="navList"><li><a href="index.html" class="active">Ballina</a></li><li><a href="cars.html">Makinat</a></li><li><a href="about.html">Rreth Nesh</a></li><li><a href="login.html">Login</a></li><li><a href="register.html">Register</a></li></ul></nav>
   </header>
-  <main>
+      <section class="section">
+         <main>
+    <section class="slider" id="slider">
+            <div class="slides">
+        <article class="slide s1">
+          <div class="slide-text">
+            <h1>Merr makinen e endrrave</h1><p>Rezervo online per pak minuta.</p><a class="btn" href="cars.html">Shiko makinat</a>
+          </div>
+          <img class="slide-img" src="images/audi-a4.jpg" alt="Audi A4">
+        </article>
+        <article class="slide s2">
+          <div class="slide-text">
+            <h1>Çmime nga 25€ ne dite</h1><p>Pa tarifa te fshehura, sigurim i perfshire.</p><a class="btn" href="register.html">Regjistrohu</a>
+          </div>
+          <img class="slide-img" src="images/yaris.jpg" alt="Toyota Yaris">
+        </article>
+        <article class="slide s3">
+          <div class="slide-text">
+            <h1>Pickup ne aeroport</h1><p>Merre makinen direkt ne Aeroportin e Prishtines.</p><a class="btn" href="about.html">Kontakto</a>
+          </div>
+          <img class="slide-img" src="images/bmw-320i.jpg" alt="BMW 320i">
+        </article>
+      </div>
+      <button class="arrow prev" id="prev" aria-label="Para">&#10094;</button>
+      <button class="arrow next" id="next" aria-label="Pas">&#10095;</button>
+      <div class="dots" id="dots"></div>
+    </section>
     <section class="section">
       <h2>Pse DriveEasy?</h2>
       <div class="cards">
@@ -24,9 +50,20 @@
       </div>
     </section>
   </main>
+      <h2>Galeria</h2>
+      <div class="gallery">
+        <figure class="gallery-item"><img src="images/golf.jpg" alt="Volkswagen Golf" loading="lazy"><figcaption>Volkswagen Golf</figcaption></figure>
+        <figure class="gallery-item"><img src="images/audi-a4.jpg" alt="Audi A4" loading="lazy"><figcaption>Audi A4</figcaption></figure>
+        <figure class="gallery-item"><img src="images/yaris.jpg" alt="Toyota Yaris" loading="lazy"><figcaption>Toyota Yaris</figcaption></figure>
+        <figure class="gallery-item"><img src="images/v-class.jpg" alt="Mercedes V-Class" loading="lazy"><figcaption>Mercedes V-Class</figcaption></figure>
+        <figure class="gallery-item"><img src="images/bmw-320i.jpg" alt="BMW 320i" loading="lazy"><figcaption>BMW 320i</figcaption></figure>
+        <figure class="gallery-item"><img src="images/octavia.jpg" alt="Skoda Octavia" loading="lazy"><figcaption>Skoda Octavia</figcaption></figure>
+      </div>
+    </section>
   <footer class="site-footer">
     <p>© 2026 DriveEasy Car Rental · Prishtine, Kosove · info@driveeasy.com</p>
   </footer>
   <script src="js/main.js"></script>
+  <script src="js/slider.js"></script>
 </body>
 </html>
